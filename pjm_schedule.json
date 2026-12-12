@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-11T02:27:43.631232Z",
-  "source_generated_at": "2026-12-10T00:29:38.868Z",
+  "scraped_at": "2026-12-12T02:19:27.495382Z",
+  "source_generated_at": "2026-12-11T03:00:00.918Z",
   "studio": "PJM Dance",
   "source_url": "https://www.pjmdancenyc.com/",
   "data_source": "https://dance-schedule-unfold-studio.vercel.app/api/schedule",
@@ -1289,7 +1289,7 @@
       "duration_minutes": 90,
       "start_hour": 18.0,
       "class_name": "Beg/Adv Beg Waacking Fusion",
-      "instructor": "Onjay Cho",
+      "instructor": "Cancelled",
       "level": "Beginner",
       "booking_url": "https://go.mindbodyonline.com/book/widgets/schedules/view/e141370d439/schedule",
       "is_canceled": false,
