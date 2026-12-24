@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-23T16:25:55.457913Z",
-  "source_generated_at": "2026-12-22T17:20:57.888Z",
+  "scraped_at": "2026-12-24T16:15:24.744076Z",
+  "source_generated_at": "2026-12-23T16:59:20.888Z",
   "studio": "PJM Dance",
   "source_url": "https://www.pjmdancenyc.com/",
   "data_source": "https://dance-schedule-unfold-studio.vercel.app/api/schedule",
@@ -1339,12 +1339,12 @@
     },
     {
       "date": "2026-12-27",
-      "start_time": "2026-12-27T21:00:00-04:00",
-      "end_time": "2026-12-27T22:30:00-04:00",
-      "start_time_display": "9:00 PM",
-      "end_time_display": "10:30 PM",
+      "start_time": "2026-12-27T21:30:00-04:00",
+      "end_time": "2026-12-27T23:00:00-04:00",
+      "start_time_display": "9:30 PM",
+      "end_time_display": "11:00 PM",
       "duration_minutes": 90,
-      "start_hour": 21.0,
+      "start_hour": 21.5,
       "class_name": "[POP UP] Open Heels",
       "instructor": "Mini Zhang",
       "level": "All Levels",
@@ -1354,7 +1354,7 @@
       "spots_left": null,
       "source_url": "https://www.pjmdancenyc.com/",
       "studio": "PJM Dance",
-      "source_event_id": "pjm:2026-12-27T20:00:00.000-05:00:pop-up-open-heels"
+      "source_event_id": "pjm:2026-12-27T20:30:00.000-05:00:pop-up-open-heels"
     },
     {
       "date": "2026-12-27",
@@ -1567,12 +1567,12 @@
     },
     {
       "date": "2026-12-28",
-      "start_time": "2026-12-28T21:00:00-04:00",
-      "end_time": "2026-12-28T22:30:00-04:00",
-      "start_time_display": "9:00 PM",
-      "end_time_display": "10:30 PM",
+      "start_time": "2026-12-28T21:30:00-04:00",
+      "end_time": "2026-12-28T23:00:00-04:00",
+      "start_time_display": "9:30 PM",
+      "end_time_display": "11:00 PM",
       "duration_minutes": 90,
-      "start_hour": 21.0,
+      "start_hour": 21.5,
       "class_name": "[POP UP] Open Heels",
       "instructor": "Mini Zhang",
       "level": "All Levels",
@@ -1582,7 +1582,7 @@
       "spots_left": null,
       "source_url": "https://www.pjmdancenyc.com/",
       "studio": "PJM Dance",
-      "source_event_id": "pjm:2026-12-28T20:00:00.000-05:00:pop-up-open-heels"
+      "source_event_id": "pjm:2026-12-28T20:30:00.000-05:00:pop-up-open-heels"
     },
     {
       "date": "2026-12-28",
@@ -1738,12 +1738,12 @@
     },
     {
       "date": "2026-12-29",
-      "start_time": "2026-12-29T21:00:00-04:00",
-      "end_time": "2026-12-29T22:30:00-04:00",
-      "start_time_display": "9:00 PM",
-      "end_time_display": "10:30 PM",
+      "start_time": "2026-12-29T21:30:00-04:00",
+      "end_time": "2026-12-29T23:00:00-04:00",
+      "start_time_display": "9:30 PM",
+      "end_time_display": "11:00 PM",
       "duration_minutes": 90,
-      "start_hour": 21.0,
+      "start_hour": 21.5,
       "class_name": "[POP UP] Open Heels",
       "instructor": "Mini Zhang",
       "level": "All Levels",
@@ -1753,7 +1753,7 @@
       "spots_left": null,
       "source_url": "https://www.pjmdancenyc.com/",
       "studio": "PJM Dance",
-      "source_event_id": "pjm:2026-12-29T20:00:00.000-05:00:pop-up-open-heels"
+      "source_event_id": "pjm:2026-12-29T20:30:00.000-05:00:pop-up-open-heels"
     },
     {
       "date": "2026-12-29",
