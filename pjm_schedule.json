@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-26T15:36:38.651090Z",
-  "source_generated_at": "2026-12-25T16:58:21.282Z",
+  "scraped_at": "2026-12-27T15:58:30.322376Z",
+  "source_generated_at": "2026-12-26T15:59:54.876Z",
   "studio": "PJM Dance",
   "source_url": "https://www.pjmdancenyc.com/",
   "data_source": "https://dance-schedule-unfold-studio.vercel.app/api/schedule",
   "mindbody_widget_token": "e141370d439",
-  "class_count": 146,
+  "class_count": 145,
   "classes": [
     {
       "date": "2026-12-21",
@@ -1307,16 +1307,16 @@
       "end_time_display": "9:00 PM",
       "duration_minutes": 90,
       "start_hour": 19.5,
-      "class_name": "Adv Beg Choreography",
-      "instructor": "Kenneth Herrera",
-      "level": "Beginner",
+      "class_name": "Open Level Vogue",
+      "instructor": "Isabella Akel",
+      "level": "All Levels",
       "booking_url": "https://go.mindbodyonline.com/book/widgets/schedules/view/e141370d439/schedule",
       "is_canceled": false,
       "is_full": false,
       "spots_left": null,
       "source_url": "https://www.pjmdancenyc.com/",
       "studio": "PJM Dance",
-      "source_event_id": "pjm:2026-12-27T18:30:00.000-05:00:adv-beg-choreography"
+      "source_event_id": "pjm:2026-12-27T18:30:00.000-05:00:open-level-vogue"
     },
     {
       "date": "2026-12-27",
@@ -1516,16 +1516,16 @@
       "end_time_display": "9:00 PM",
       "duration_minutes": 90,
       "start_hour": 19.5,
-      "class_name": "Adv Beg Choreography",
-      "instructor": "Kenneth Herrera",
-      "level": "Beginner",
+      "class_name": "Open Level Vogue",
+      "instructor": "Isabella Akel",
+      "level": "All Levels",
       "booking_url": "https://go.mindbodyonline.com/book/widgets/schedules/view/e141370d439/schedule",
       "is_canceled": false,
       "is_full": false,
       "spots_left": null,
       "source_url": "https://www.pjmdancenyc.com/",
       "studio": "PJM Dance",
-      "source_event_id": "pjm:2026-12-28T18:30:00.000-05:00:adv-beg-choreography"
+      "source_event_id": "pjm:2026-12-28T18:30:00.000-05:00:open-level-vogue"
     },
     {
       "date": "2026-12-28",
@@ -1583,25 +1583,6 @@
       "source_url": "https://www.pjmdancenyc.com/",
       "studio": "PJM Dance",
       "source_event_id": "pjm:2026-12-28T20:30:00.000-05:00:pop-up-open-heels"
-    },
-    {
-      "date": "2026-12-28",
-      "start_time": "2026-12-28T22:30:00-04:00",
-      "end_time": "2026-12-29T00:00:00-04:00",
-      "start_time_display": "10:30 PM",
-      "end_time_display": "12:00 AM",
-      "duration_minutes": 90,
-      "start_hour": 22.5,
-      "class_name": "Open Level Vogue",
-      "instructor": "Isabella Akel",
-      "level": "All Levels",
-      "booking_url": "https://go.mindbodyonline.com/book/widgets/schedules/view/e141370d439/schedule",
-      "is_canceled": false,
-      "is_full": false,
-      "spots_left": null,
-      "source_url": "https://www.pjmdancenyc.com/",
-      "studio": "PJM Dance",
-      "source_event_id": "pjm:2026-12-28T21:30:00.000-05:00:open-level-vogue"
     },
     {
       "date": "2026-12-28",
